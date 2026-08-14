@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>J.A.R.V.I.S.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="background-grid"></div>
+
+    <div class="scanline"></div>
+
+    <header>
+
+        <div class="logo">
+            J.A.R.V.I.S.
+        </div>
+
+        <div class="system-status">
+
+            <span class="status-light"></span>
+
+            SYSTEM ONLINE
+
+        </div>
+
+        <div id="clock">
+            00:00:00
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- LEFT PANEL -->
+
+        <aside class="panel left-panel">
+
+            <div class="panel-title">
+                SYSTEM STATUS
+            </div>
+
+            <div class="stat">
+                <span>AI CORE</span>
+                <strong class="green">
+                    ONLINE
+                </strong>
+            </div>
+
+            <div class="stat">
+                <span>NETWORK</span>
+                <strong class="green">
+                    CONNECTED
+                </strong>
+            </div>
+
+            <div class="stat">
+                <span>VOICE</span>
+                <strong id="voiceState">
+                    STANDBY
+                </strong>
+            </div>
+
+            <div class="stat">
+                <span>SECURITY</span>
+                <strong class="green">
+                    ACTIVE
+                </strong>
+            </div>
+
+            <div class="stat">
+                <span>AI MODEL</span>
+                <strong>
+                    GPT-5
+                </strong>
+            </div>
+
+        </aside>
+
+
+        <!-- CENTER -->
+
+        <section class="center">
+
+            <div class="reactor">
+
+                <div class="ring ring-one"></div>
+
+                <div class="ring ring-two"></div>
+
+                <div class="ring ring-three"></div>
+
+                <div class="core">
+
+                    <div class="core-inner"></div>
+
+                </div>
+
+            </div>
+
+
+            <div id="state">
+                AWAITING COMMAND
+            </div>
+
+
+            <div
+                id="chat"
+                class="chat"
+            >
+
+                <div class="message jarvis">
+
+                    <span class="speaker">
+                        JARVIS
+                    </span>
+
+                    Good evening. All systems are
+                    operational. How may I assist you?
+
+                </div>
+
+            </div>
+
+
+            <div class="input-container">
+
+                <button
+                    id="micButton"
+                    title="Voice input"
+                >
+                    🎙
+                </button>
+
+                <input
+                    id="messageInput"
+                    type="text"
+                    placeholder="Speak or type a command..."
+                    autocomplete="off"
+                >
+
+                <button id="sendButton">
+                    SEND
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT PANEL -->
+
+        <aside class="panel right-panel">
+
+            <div class="panel-title">
+                AI ACTIVITY
+            </div>
+
+            <div class="visualizer">
+
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <div class="stat">
+
+                <span>PROCESSOR</span>
+
+                <strong>
+                    NORMAL
+                </strong>
+
+            </div>
+
+            <div class="stat">
+
+                <span>MEMORY</span>
+
+                <strong>
+                    OPTIMAL
+                </strong>
+
+            </div>
+
+            <div class="stat">
+
+                <span>CONNECTION</span>
+
+                <strong id="latency">
+                    -- ms
+                </strong>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
